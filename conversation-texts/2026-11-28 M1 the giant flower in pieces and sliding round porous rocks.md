@@ -159,6 +159,46 @@ Still finding the Move feature's current text; the table list is next.
 
 Move already says a blocked step slides along an edge at a slant, so this session's rock rule fits as one more sentence there. Next: the closing scripts.
 
+No pictures this session, so the picture book has nothing to print. Writing the handover now.
+
+Committing the handover and the session text, then pushing both.
+
+Closing is done, except the Tessera Records entry, which waits for your yes.
+
+**Saved and pushed:**
+- The handover in the M1 trial's CLAUDE.md.
+- This session's text in claude-logs, "2026-11-28 M1 the giant flower in pieces and sliding round porous rocks".
+- This session had no pictures, so nothing went to the Bring in file.
+
+**Proposed for Tessera Records:** one sentence for the feature **Move** (version 23). It goes right after the sentence Move already has about sliding:
+
+> Walking into an edge or object at a slant slides the character along it: a blocked step tries the same step turned 30°, then 60°, to either side. **A porous rock slides the character round it even when they walk straight at it: they go round the side they aim toward, or round the other side if that one is blocked. Where rocks stand too close together to walk between, the character goes round the whole cluster.**
+
+Q1. Should this be feature text only, with no decision? I recommend feature text only. It's the same kind of change as a shut chest stopping you, which went into Open a chest's text only.
+
+Nothing else from this session gets a record:
+- **The giant flower model in pieces:** a trial tool, models from files.
+- **The stalk fix:** a fix.
+- **The list that says what slides you round it:** code.
+
+Say yes, or yes with changes, and I'll enter it and note it in the handover.
+
 ---
 
-Prompt for the next session: read the M1 trial's CLAUDE.md status. A giant flower's model in pieces is in the game (v0.674.0): models/giant-flower.glb is Claude's pieces reference file until Dani sends her own rigged model through Import models; each flower's sliders pose it, no new sliders. Porous rocks slide the character round them (v0.675.0); what slides is the list DEMO_SLIDE_ROUND in src/key.js, so coal seams or a new harvestable take one word. Closing: one sentence for Move in Tessera Records was proposed and waits for Dani's answer; the handover and this text are saved.
+### Dani · 2026-11-29 15:49
+
+yes
+
+---
+
+### Claude · 2026-11-29 15:49
+
+Entering it now: Move's text with the new sentence, saved as version 23.
+
+Saved as Move version 23. Checking whether Move is printed in the design documents:
+
+Only the new sentence changed, in the four documents that print Move. Committing them, then updating the handover's line and the session text:
+
+---
+
+Prompt for the next session: read the M1 trial's CLAUDE.md status. A giant flower's model in pieces is in the game (v0.674.0): models/giant-flower.glb is Claude's pieces reference file until Dani sends her own rigged model through Import models; each flower's sliders pose it, no new sliders. Porous rocks slide the character round them (v0.675.0); what slides is the list DEMO_SLIDE_ROUND in src/key.js, so coal seams or a new harvestable take one word. Closing: Move version 23 is in Tessera Records (feature text only); the handover and this text are saved.
