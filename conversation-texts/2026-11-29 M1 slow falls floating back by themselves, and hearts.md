@@ -439,6 +439,19 @@ yeah go ahead. "technical difficulties and challenges"
 
 The section is in and pushed. Updating the handover and the session's text to match.
 
+I've added the new section, **Technical difficulties and challenges**, at the end of the M1 mechanics prototype document, and pushed it. Its first entry:
+
+"Floating in the void with a fade timer never worked reliably with clouds and tile hopping; it was always too buggy. For playtesting M1, a fall into the void now floats the player back by itself."
+
+The handover now says future difficulties go in this section, and the session's text is saved to the end. Everything is pushed, so the session is closed.
+
 ---
 
-Prompt for the next session: read the M1 trial's CLAUDE.md status (30 November). A slow fall now floats back by itself at Max depth (v0.687.0); a jump that comes over a tile or a leaf again lands as a jump, with no fade (v0.688.0); In the void has a fourth choice, falls in, with hearts (v0.689.0, Hearts 3), not yet played by Dani. Online is v0.687.0 until Dani presses Put online. Technical difficulties go in the section Technical difficulties and challenges at the end of DOCS/33a, the M1 mechanics prototype. Dani's usage is limited: keep replies short. The next version is v0.690.0.
+### Dani · 2026-11-30 16:04
+
+one more than close please
+can you please add the difficulty that was addressed earlier to this secton, and make sure it's not duplicated
+
+---
+
+Prompt for the next session: read the M1 trial's CLAUDE.md status (30 November). A slow fall now floats back by itself at Max depth (v0.687.0); a jump that comes over a tile or a leaf again lands as a jump, with no fade (v0.688.0); In the void has a fourth choice, falls in, with hearts (v0.689.0, Hearts 3), not yet played by Dani. Online is v0.687.0 until Dani presses Put online. Technical difficulties go in the section Technical difficulties and challenges at the end of DOCS/33a, the M1 mechanics prototype (two bullets: the void's fade timer, and the kit sinking into the sleeve, moved there from open question 129). Dani's usage is limited: keep replies short. The next version is v0.690.0.
