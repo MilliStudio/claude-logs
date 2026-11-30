@@ -391,6 +391,54 @@ Both are entered: the decision, with your why and set to M1 only since it's for 
 
 Handover written. Now saving the session's text and pictures.
 
+All closed up, except one question.
+
+**Q1:** I couldn't find a "difficulties" place anywhere, either in Tessera Records' documents or in the design files. I recommend a new section, **Difficulties**, in the M1 mechanics prototype document (DOCS/33a), starting with:
+
+"Floating in the void with a fade timer never worked reliably with clouds and tile hopping; it was always too buggy. For playtesting M1, a fall into the void now floats the player back by itself."
+
+Say yes, or tell me where it should go.
+
+**Done:**
+- The decision "A fall into the void floats the player back by itself" is in Tessera Records with your why. I set it to M1 only, because your why says it's for playtesting M1.
+- Fall into the void is now version 9, and the printed design documents are updated and pushed.
+- No record for hearts or the Blender add-on.
+- The handover, the session's text and its two pictures are saved and pushed. The pictures' PDF is waiting in the Bring in file.
+- Online is still v0.687.0. Press Put online when you want the leaf jump fix and hearts in the app.
+
 ---
 
-Prompt for the next session: read the M1 trial's CLAUDE.md status (30 November). A slow fall now floats back by itself at Max depth (v0.687.0); a jump that comes over a tile or a leaf again lands as a jump, with no fade (v0.688.0); In the void has a fourth choice, falls in, with hearts (v0.689.0, Hearts 3), not yet played by Dani. Online is v0.687.0 until Dani presses Put online. Waiting for Dani: where "difficulties in documents" goes (none exists; Claude recommended a section in DOCS/33a), the entry being the reason of the decision "A fall into the void floats the player back by itself". Dani's usage is limited: keep replies short. The next version is v0.690.0.
+### Dani · 2026-11-30 15:57
+
+q1
+there was a section where we put other difficulties into in the logs, but i can't remember it. it was difficulties or challenges or something. you suggested we put it in an already existing section but i can't remember what that was either
+
+---
+
+### Claude · 2026-11-30 15:57
+
+I found it in the saved sessions. On 25 November you asked the same thing, about the kit sinking into the sleeve. There was no difficulties or challenges section then either. You suggested "it can be in open questions maybe?", and it went in as open question 129. So the existing section was open questions.
+
+Open questions don't fit this one, though, because this difficulty is already solved: you made falls float back by themselves. The decision's why already records it.
+
+**Q1:** I recommend starting the section now, as **Difficulties** in the M1 mechanics prototype document (DOCS/33a), so the next ones have a home. Its first entry would be:
+
+"Floating in the void with a fade timer never worked reliably with clouds and tile hopping; it was always too buggy. For playtesting M1, a fall into the void now floats the player back by itself."
+
+Yes?
+
+---
+
+### Dani · 2026-11-30 16:00
+
+yeah go ahead. "technical difficulties and challenges"
+
+---
+
+### Claude · 2026-11-30 16:01
+
+The section is in and pushed. Updating the handover and the session's text to match.
+
+---
+
+Prompt for the next session: read the M1 trial's CLAUDE.md status (30 November). A slow fall now floats back by itself at Max depth (v0.687.0); a jump that comes over a tile or a leaf again lands as a jump, with no fade (v0.688.0); In the void has a fourth choice, falls in, with hearts (v0.689.0, Hearts 3), not yet played by Dani. Online is v0.687.0 until Dani presses Put online. Technical difficulties go in the section Technical difficulties and challenges at the end of DOCS/33a, the M1 mechanics prototype. Dani's usage is limited: keep replies short. The next version is v0.690.0.
