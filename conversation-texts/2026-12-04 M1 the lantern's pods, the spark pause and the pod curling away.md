@@ -259,3 +259,40 @@ I've moved the two curl sliders into the pod's group, under Pod opens to, with t
 The editor now shows the curl sliders in the pod's group, with the pod's Try after them. Updating the README.
 
 Pushed v0.736.0. Now updating the handover and the session text to match.
+
+I've moved the two curl sliders up into the pod's group, so they now sit with the other pod sliders (v0.736.0). Under **Waking: 1, the pod opens**, the order is now:
+
+1. Pod opens: starts
+2. Pod opens: takes
+3. Pod opens to
+4. Opened pod curls away: starts
+5. Opened pod curls away: takes
+6. the pod's Try
+
+The separate heading, "Waking: the opened pod goes", is gone. The sliders keep their names and your values. I checked the order in the map editor in the test browser, and all tests pass.
+
+I took "the sliders are fine" to mean the sprout's leaves don't need a fade of their own, so I added no new sliders. If you meant something else, tell me.
+
+The handover and the session text are updated and pushed.
+
+---
+
+### Dani · 2026-12-04 22:28
+
+i want the parts to shatter after they lay flat on the ground not shrink
+
+---
+
+### Claude · 2026-12-04 22:29
+
+Now key.js: the step's constant gets a new name, and the curl's number goes.
+
+Shell quoting is mangling the backslashes, so I'm switching to a file of exact replacements.
+
+Now the game code. I'm writing the replacement as a script file to avoid the escaping trouble.
+
+The one failing test expects the last commit to match key.js, which it will once committed. Now testing the fall and the shatter in the hidden browser, slowed down.
+
+It works: the pieces fall flat, then break into orange cubes that scatter and sink away. Updating the README and saving the version.
+
+Pushed. Now updating the handover and the session text.
