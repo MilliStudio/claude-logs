@@ -296,3 +296,59 @@ The one failing test expects the last commit to match key.js, which it will once
 It works: the pieces fall flat, then break into orange cubes that scatter and sink away. Updating the README and saving the version.
 
 Pushed. Now updating the handover and the session text.
+
+The pod's pieces now fall flat on the ground and then shatter, instead of curling and shrinking (v0.737.0).
+
+- **The fall:** once the pod has opened, the pieces fall the rest of the way down until they lie flat, speeding up as they go.
+- **The shatter:** as each piece lands, it breaks into cubes in its own colours, the way a dried giant flower shatters. The cubes burst out a little, then sink and shrink away.
+- **Sliders:** they're now called **Opened pod falls flat: starts** and **takes**, with your same times, still under Waking: 1, the pod opens. The pod's Try plays it.
+- **The cubes:** how many, how big and how far they burst are my numbers, with no sliders. How long they stay follows Fly to you after and Reach you in, as the flower's cubes do. I can add sliders for any of them.
+- **The sprout's leaves** still shrink away while the pieces fall.
+
+I watched it slowed down in the test browser: the pieces lie flat, burst into cubes, and the next play starts whole. All tests pass. The handover and the session text are updated and pushed.
+
+---
+
+### Dani · 2026-12-04 22:40
+
+no there are no sproud shatter sliders. also it seems there are two different sliders controlling how long it stays open. fix that please. also i think they don't need to curl or lay on the ground anymore.
+
+---
+
+### Claude · 2026-12-04 22:41
+
+Before I build, here are the sliders I'd add. Your rule is that you pick the shatter sliders and name them yourself.
+
+**What I'll change either way:** the pieces stop falling and curling. They stay open at Pod opens to, then shatter where they stand. That leaves one slider for how long the pod stays open. The second one you noticed is "Opened pod falls flat: takes": the fall starts slowly, so it also kept the pod looking open. It goes.
+
+**Q1:** Shall I build these five sliders under Waking: 1, the pod opens, with these names? I recommend all five.
+
+1. **Pod stays open for**: seconds after the pod has opened until it shatters. Now 2 s. It replaces both "Opened pod falls flat" sliders.
+2. **Each piece shatters into**: how many cubes each piece breaks into. Now 12.
+3. **Cube size**: how big each cube is, as a share of its piece's length. Now about 11%.
+4. **Cubes burst out**: how far the cubes fly, as a share of the piece's length. Now about 40%.
+5. **Cubes last**: seconds until the cubes have sunk and shrunk away. Now 0.45 s, borrowed from the harvesting sliders Fly to you after and Reach you in. This slider would give the pod its own.
+
+The sprout's leaves would shrink away while the cubes last.
+
+---
+
+### Dani · 2026-12-04 22:42
+
+sounds good. no need for anything to shrink i think it can all shatter.
+
+---
+
+### Claude · 2026-12-04 22:43
+
+I'll build the five sliders under those names. The sprout's leaves will shatter together with the pod's pieces, so nothing shrinks away any more.
+
+Dani has saved slider values and a map since v0.737.0; they'll go in with this version. Now the code.
+
+Now the game code change itself.
+
+Tests pass. Checking it in the hidden browser, slowed down.
+
+The whole sprout shatters where it stands: orange cubes from the pod and olive ones from the leaves. Now checking the editor's slider order.
+
+Committed with her map backups. Now the handover and the session text.
