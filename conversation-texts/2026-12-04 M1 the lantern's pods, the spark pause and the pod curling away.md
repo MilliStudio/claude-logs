@@ -1,0 +1,229 @@
+# 2026-12-04 M1 the lantern's pods, the spark pause and the pod curling away
+
+The messages of this conversation, Dani's and Claude's, without the code, tool calls and tool output. Private: never commit or share.
+
+---
+
+### Dani · 2026-12-04 20:50
+
+i shifted the sprout location in blender so that it's sitting under the t ree's portal (to get the ball of sparkles shoot up in a straight line rather than to the side) but it doesn't open  up properly now. can you investigate and give me instructions on what i need to do to fix it
+
+---
+
+### Claude · 2026-12-04 20:50
+
+I'm comparing your lantern10 and lantern11 in Blender (read only) to see what moved.
+
+The cause is clear from the files. Checking a few other places where the game assumes the sprout sits at the lantern's middle, before I write the steps.
+
+Bottles of awakening land at the lantern's middle, so a moved pod also misses its deliveries. Now listing every object in lantern11, hidden ones too, so the steps catch everything.
+
+---
+
+### Dani · 2026-12-04 20:52
+
+(sent while Claude was working) should i shift the tree insteadd?
+
+---
+
+### Claude · 2026-12-04 20:52
+
+Yes, shift the tree instead. The sprout has to stay at the model's middle, and the tree can go anywhere around it.
+
+**Why it broke.** The game takes the model's middle (Blender's world origin) as the lantern's middle. The pod's pieces still share one origin. While that origin is at the middle, the game works out each piece's hinge itself, on its own outer bottom edge. You moved the pod 0.64 m off the middle, so the game used that shared origin as the hinge for all five pieces. It also tips each piece away from the middle. So all five tipped the same way about one point instead of opening outward. The bottles of awakening would also have flown into the old spot, beside the pod, because they land at the middle.
+
+Your placement is good: the pod's middle is only 5 cm from the sparks' middle. Move both by the same amount, so the pod goes back to the middle and stays under the portal.
+
+**Steps in lantern11:**
+1. In the Outliner, right-click the **sprout** collection and choose **Select Objects**.
+2. With the mouse over the 3D view, press **G**, type **0.488**, press **Tab**, type **0.411**, press **Enter**.
+3. Check it worked: in the N panel's Item tab, pod-piece-1's Location should read X 0, Y 0.
+4. In the Outliner, click the eye on the **pods** collection to show it. The tree, its leaves, the sparks and the lantern pods (192 objects) are all inside the Empty **lantern-tree**, so moving it moves the whole tree.
+5. Click **lantern-tree** in the Outliner. Over the 3D view, press **G**, type **0.488**, **Tab**, **0.411**, **Enter**.
+6. Click the eye on pods again to hide it, if you like. Import models takes the lantern pods hidden or not.
+7. Save, press **Send to game**, and wait for "Imported …".
+
+The pod then opens outward on all sides again, the sparks rise straight up, and the bottles fly into the pod. The tree will stand 0.64 m farther to one side on its tile than it does now.
+
+I only read your files; nothing in the trial changed.
+
+---
+
+### Dani · 2026-12-04 21:05
+
+the pod fade doesn't sync with the time it opens
+
+---
+
+### Claude · 2026-12-04 21:07
+
+The fade's start is counted from waking, apart from the opening. Checking how the pod's own Try loops, since the fade will belong to the pod's opening now.
+
+---
+
+### Dani · 2026-12-04 21:07
+
+(sent while Claude was working) add another slider for the spark ball pause before it bursts
+
+---
+
+### Claude · 2026-12-04 21:07
+
+Adding that too: a pause between the ball flying up and its burst. First finishing the fade in planet.js, so your open trial keeps working.
+
+Now the planet.js side of the fade.
+
+Now the pause: the constant, its slider, and the sparks' code.
+
+All 261 tests pass. Now checking it in a hidden browser on the trial, read only. Looking for the harness from the last lantern session.
+
+Format matches. Running the hidden browser check now: waking the lantern with your current values and a 1.5 s pause set in that browser only.
+
+No flash now: the pod waits, gone, between plays, and the tree stands again after Stop. Updating the README and saving it as a new version.
+
+---
+
+### Dani · 2026-12-04 21:12
+
+(sent while Claude was working) the fruit pods don't align with the branches in the game
+
+---
+
+### Claude · 2026-12-04 21:12
+
+All 261 pass. Saving v0.732.0, then I'll look at the lantern pods.
+
+v0.732.0 is pushed. Now the fruit pods: checking where each lantern pod's origin sits in your newest lantern file against its branch, and how the game places them.
+
+She sent lantern11 again at 21:10. Reading it now.
+
+The add-on's Game check counts lantern pods by name, so it would count your two lantern-pod-2 objects as one. I'll fix that too. Now the game's code.
+
+---
+
+### Dani · 2026-12-04 21:15
+
+(sent while Claude was working) i'd rather sizee them in blender
+
+---
+
+### Claude · 2026-12-04 21:16
+
+Checking it in the hidden browser next. I'm adding each pod's hang point to the game's test readout, so I can compare it with Blender.
+
+I've pushed two versions. Your trial reloads by itself, and you don't need to send anything again.
+
+**v0.732.0: the fade and the spark pause**
+- The fade was starting before the pod opened. You moved **Pod opens** to 7 s, but **Opened pod fades away** still started 3 s after waking. So the pod faded away closed, before it opened.
+- Now the fade's start counts from when the pod has finished opening, so it follows the opening wherever you move it. It starts at 2 s, the gap your values had before. The slider now reads "… s after the pod has opened".
+- The pod's own Try now plays the fade too, after the opening.
+- New slider: **Spark ball pauses before it bursts**, under Waking: 2, the sparks. It's at 0 s, so nothing changes until you move it.
+
+**v0.733.0: the fruit pods**
+- **Size:** your pods now keep their size from Blender. **Pods on the tree** sizes only the game's own pods. It was shrinking yours to 80% around their middles, which pulled each one 4–7 cm off its branch.
+- **The copy:** lantern-pod-2.001 is now a pod of its own. Because it had lantern-pod-2's name, the game treated the two as one pod. The copy was sized and swung around lantern-pod-2's middle, 1.44 m away, so it sat about 29 cm off its branch.
+- **Growing:** each pod now grows and swings from the point where it touches its branch, so you don't need to set their origins.
+
+**Your lantern11:** the sprout is back at the middle and opens properly. The pod sits within 5 cm under the sparks' middle, so the ball rises straight.
+
+I checked both versions in a hidden browser on your trial without saving anything:
+- With your values, the pod opens at 7–8 s and fades at 10–11.4 s.
+- With a test pause of 1.5 s, the ball waits after flying up, then bursts.
+- All 5 pods hang at their Blender size.
+
+All 261 tests pass. The Tessera add-on's Game check now counts each pod object; restart Blender to get it.
+
+---
+
+### Dani · 2026-12-04 21:58
+
+sorry can you readd the zoom to lantern tree try button. also there should be a fade timer for the sprout after it opens
+
+---
+
+### Claude · 2026-12-04 21:58
+
+Checking which version M1 testing runs and how the zoom was taken out of the Try, before changing anything.
+
+M1 testing has v0.733.0 and your pause of 2.4 s. The zoom request is clear, so I'm restoring it first. Reading how v0.730.0 took it out.
+
+Restoring the zoom is written. Checking it in the hidden browser: pressing the Lanterns Try and reading the camera's zoom.
+
+The Try zooms out to 27.5 m and back again. Saving it as v0.734.0.
+
+The Lanterns Try zooms out and back again (v0.734.0, pushed). In the hidden browser it went from 9 m out to 27.5 m and back. The pod's own Try still doesn't zoom. All 261 tests pass. M1 testing gets it when you press Update M1 testing.
+
+On the sprout's fade, one question first:
+
+**Q1.** The pod already has a fade timer since v0.732.0, in the group **Waking: the opened pod goes** at the end of the Lanterns sliders:
+- **Opened pod fades away: starts** — 2 s after the pod has opened
+- **Opened pod fades away: takes** — 1.4 s
+
+With your M1 testing values, the pod opens at 7–8 s and fades at 10–11.4 s. The sprout's leaves on the ground shrink away over that same time; they don't fade. Did you mean those leaves?
+
+If so, I recommend this:
+- The leaves fade instead of shrinking.
+- They get two sliders of their own: **Sprout's leaves fade away: starts** (… s after the pod has opened) and **takes**.
+- I move both fades into **Waking: 1, the pod opens**, beside the opening, so they're easy to find.
+
+---
+
+### Dani · 2026-12-04 22:01
+
+lastly i think it better the pod parts shrink instead of fade. but they don't shrink into the center, each part shrinks by curling
+
+---
+
+### Claude · 2026-12-04 22:03
+
+Got it. The opened pod's pieces will shrink by curling instead of fading. Each piece rolls up from its tip, outward the way it opened, and shrinks into its own hinge, not into the middle. Checking how many points the pod pieces have, since each one is bent every frame while it curls.
+
+Each pod piece has only 76 points, so it will bend at its rows of points: a faceted curl, which fits the low-poly look. Writing the code.
+
+Now the code: the curl helpers beside openSprout().
+
+Now the constant, the step's new name and the setup. Renaming "Opened pod fades away" to **Opened pod curls away**; its values stay the same.
+
+Now replacing the see-through pod looks with the curl setup in the lantern's build.
+
+---
+
+### Dani · 2026-12-04 22:04
+
+(sent while Claude was working) we can close after this
+
+---
+
+### Claude · 2026-12-04 22:06
+
+I'm checking the curl in the hidden browser now: a slowed pod Try with pictures taken while it curls.
+
+The curl runs on time. Now I'm looking at the pictures to check its shape.
+
+The curl works. In Dani's pod the pieces first unroll flat, then roll outward from their tips while they shrink into their hinges. Next: README, version, commit.
+
+Now the version, tests, commit and push.
+
+v0.735.0 is pushed. Now closing the session: handover, session text and pictures.
+
+No pictures or pages came up this session, so there's nothing to print. Now the handover in the project file.
+
+---
+
+### Dani · 2026-12-04 22:10
+
+(sent while Claude was working) tr and we can close the conversation. please add 4 work hours to any missing days including today
+
+---
+
+### Claude · 2026-12-04 22:10
+
+Dani wants Tessera Records and 4 hours for each missing day, today included. I'm reading the Tessera recording rules first.
+
+Hours added. Now the handover entry in the project file.
+
+Now writing the handover changes in one go.
+
+Still on the handover: one line in the file has a hidden character in a folder path, and I'm fixing the script that matches it.
+
+The handover is written; the leftover backslash check was a false alarm. Now saving the session text again so it includes Dani's last message, then committing and pushing both repositories.
