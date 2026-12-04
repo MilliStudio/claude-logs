@@ -167,6 +167,29 @@ Both versions and the records are done. Now closing the session: the handover, t
 
 Handover pushed. Now saving this session's text and pictures to claude-logs.
 
+I've made all three lantern changes. They're in v0.730.0, committed and pushed, and this session is closed.
+
+**Lantern changes**
+- **Lanterns Try:** the tree grows again and the camera stays where it is.
+- **Pod's own Try:** it sits right under **Pod opens to**, in "Waking: 1, the pod opens". It opens every awake lantern's pod by itself, with the tree hidden, again and again until you press Stop. Then the tree comes back.
+- **Pod fades out:** when a lantern wakes, the opened pod now fades away where it stands instead of shrinking. Its slider is now called **Opened pod fades away**, with the same values.
+
+I checked all three in the hidden browser with your lantern09, and all 261 tests pass. While waking, the pod fades from fully seen at 1.2 s to gone at 4 s, keeping its size.
+
+**Two things to know**
+- The sprout's leaves on the ground still shrink, since you asked about the pod. If they should fade too, it's a quick change.
+- I broke one file for under a minute while working. If your open trial failed to load around 18:00, that was me; a reload fixes it.
+
+**Tessera Records:** the new forge window decision and Upgrade a tool version 13 are in, and the printed documents are updated.
+
+**Closed up:** the handover is in the project file, and the session's text and pictures are in claude-logs. The picture PDF is waiting in the Bring in file. M1 testing gets v0.729.0 and v0.730.0 when you press Update M1 testing.
+
 ---
 
-Closing note (4 December 2026, about 18:20): v0.729.0 and v0.730.0 are pushed: a forge's window reads carried up to the need over the need (2/3, 3/3), apparatuses unchanged; the Lanterns Try no longer zooms; a Try for the pod alone; the opened pod fades out instead of shrinking. Tessera Records: the decision "A forge’s window counts what the player carries up to what it needs" and Upgrade a tool version 13 (Tessera DOCS 997e3a5). Prompt for the next session: In tessera-m1, read the end of this text and the 4 December entries in CLAUDE.md. Ask Dani how the forge windows (v0.729.0) and the lantern's Try buttons and fading pod (v0.730.0) play once she has updated M1 testing; whether the sprout's leaves should fade with the pod too. The giant flower leaf fade proposed earlier on 4 December still waits for her yes. Other sessions may be working in the main folder: check git status and agree a version number (v0.731.0 is next).
+### Dani · 2026-12-04 20:47
+
+works great. we can close this window
+
+---
+
+Closing note (4 December 2026, about 18:20, and 20:45): v0.729.0 and v0.730.0 are pushed: a forge's window reads carried up to the need over the need (2/3, 3/3), apparatuses unchanged; the Lanterns Try no longer zooms; a Try for the pod alone; the opened pod fades out instead of shrinking. Dani played them: "works great". Tessera Records: the decision "A forge’s window counts what the player carries up to what it needs" and Upgrade a tool version 13 (Tessera DOCS 997e3a5). Prompt for the next session: In tessera-m1, read the end of this text and the 4 December entries in CLAUDE.md. Ask Dani whether the sprout's leaves should fade with the pod too. The giant flower leaf fade proposed earlier on 4 December still waits for her yes. Another session took v0.731.0 (a lantern model's tree growing piece by piece); Dani's import of 20:39 waits uncommitted in the main folder for the next version. Check git status and agree a version number (v0.732.0 is next).
