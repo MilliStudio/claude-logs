@@ -227,3 +227,35 @@ Now writing the handover changes in one go.
 Still on the handover: one line in the file has a hidden character in a folder path, and I'm fixing the script that matches it.
 
 The handover is written; the leftover backslash check was a false alarm. Now saving the session text again so it includes Dani's last message, then committing and pushing both repositories.
+
+I've changed the lantern's opened pod so each piece curls away instead of fading. That's v0.735.0, and the session is now closed.
+
+**The curl:** once the pod has opened, each piece rolls up outward from its tip and shrinks into the spot where it's hinged until it's gone. Your pieces are cupped inward, so they first flatten out and then curl. I tried it with slowed timings in the test browser, and the pieces are gone as the step ends. How far a piece curls (270°) is my own number, with no slider. I can add a slider, or make the pieces curl inward instead. The slider is now called **Opened pod curls away**, with the same times as before.
+
+**Tessera Records:** I recommend no design records this time. The changes are looks and trial tools, and the curl is a look you're still trying out, like the sparks. The record for the lantern tree still says "the opened sprout shrinks away". I left it as it is.
+
+**Hours:**
+- 4 hours for today (4 December) are now in the Bring in file.
+- 2 and 3 December, 4 hours each, were already waiting there.
+- 15 November to 1 December came in when you pressed Bring in on 2 December. If you press it again, those show as already there and aren't added twice.
+- 21 and 29 October stay out, as you said before.
+
+**Still open:** you asked for "a fade timer for the sprout after it opens". Do you mean the sprout's leaves? Right now they shrink in the same step as the pod. I recommend giving the leaves timing sliders of their own.
+
+**Closed:** the project file's status is updated, and the session's text is saved and pushed. There were no pictures this session, so nothing went to PDF. This last request took about 10 minutes: v0.735.0 at 22:09, the handover at 22:14.
+
+---
+
+### Dani · 2026-12-04 22:23
+
+the sliders are fine but you need to put them with the sliders belonging to sprout above
+
+---
+
+### Claude · 2026-12-04 22:24
+
+I've moved the two curl sliders into the pod's group, under Pod opens to, with the pod's Try after them. Now I'm checking that the slider settings are written correctly and testing the editor.
+
+The editor now shows the curl sliders in the pod's group, with the pod's Try after them. Updating the README.
+
+Pushed v0.736.0. Now updating the handover and the session text to match.
