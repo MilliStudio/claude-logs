@@ -381,3 +381,37 @@ can we close this conversation please. and tr
 ### Claude · 2026-12-05 15:19
 
 I'm looking up the current text of the Lantern → lantern tree feature in Tessera Records, to see what needs updating.
+
+There's one record to change in Tessera Records, the **Lantern → lantern tree** feature. It still says the opened sprout shrinks away.
+
+**Lantern → lantern tree**, version 18, in its behaviour:
+- Now: "Then its leaves grow, then its Lantern Pods, and the opened sprout shrinks away."
+- New: "Then its leaves grow, then its Lantern Pods. The opened sprout stays open a moment, then shatters where it stands, as a dried giant flower does."
+
+I don't recommend a decision, because it only changes how the sprout goes away, which you've called a refinement before.
+
+Nothing else from this session needs a record:
+- The pods sized in Blender and the Try buttons are trial tools.
+- The spark pause and the five shatter sliders are tuning.
+
+**Q1.** The same feature has the waking order wrong since v0.723.0. It says the portal grows while the tree grows. In the game, following your order, the portal comes first, then the trunk grows piece by piece. I recommend fixing this sentence too:
+- Now: "The portal, the blue orb, grows from that light while the tree grows from its base along its own shape."
+- New: "The portal, the blue orb, grows from that light first; then the tree grows from its base, piece by piece."
+
+I left out the sparks, since you said their look isn't permanent.
+
+Once you answer, I'll enter what you approve and close the session.
+
+The handover and the session text are updated and pushed. Your 4 December hours are in the Bring in file. Since v0.738.0 you've saved slider changes in the trial. They haven't been committed yet and will go in with the next version.
+
+---
+
+### Dani · 2026-12-05 15:21
+
+q1 it's not an important detail but you can adjust the record thanks
+
+---
+
+### Claude · 2026-12-05 15:22
+
+The record is saved, and Tessera Records reprinted the four documents that contain it. Next I'm committing those, then updating the handover and session text.
