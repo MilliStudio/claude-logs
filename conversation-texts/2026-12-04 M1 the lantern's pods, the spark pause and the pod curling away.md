@@ -352,3 +352,32 @@ Tests pass. Checking it in the hidden browser, slowed down.
 The whole sprout shatters where it stands: orange cubes from the pod and olive ones from the leaves. Now checking the editor's slider order.
 
 Committed with her map backups. Now the handover and the session text.
+
+The pod no longer falls or curls. It stays open, then the whole sprout, pod pieces and leaves together, shatters where it stands into cubes in its own colours. That's v0.738.0.
+
+**The two sliders that kept it open** were "Opened pod falls flat: starts" and "takes". The fall started slowly, so "takes" also kept the pod looking open. Both are gone, and one slider now sets how long it stays open.
+
+**The new sliders** are your five, under **Waking: 1, the pod opens**, after Pod opens to, with the pod's Try after them:
+- **Pod stays open for**: 2 s
+- **Each piece shatters into**: 12 cubes
+- **Cube size**: 11% of the piece
+- **Cubes burst out**: 42% of the piece
+- **Cubes last**: 0.45 s
+
+I checked it in the test browser, slowed down. The pod stays open, then pieces and leaves shatter at once, and the cubes are gone as Cubes last ends. The editor lists the sliders in that order. All tests pass.
+
+**Still shrinking:** the bud's light, which shrinks into the pod's middle as the pod opens. I left it, because it's part of the opening, not the pod going away.
+
+This version also holds the map you imported from M1 testing at 22:35 and the slider values you've saved since v0.737.0. The handover and the session text are updated and pushed.
+
+---
+
+### Dani · 2026-12-05 15:19
+
+can we close this conversation please. and tr
+
+---
+
+### Claude · 2026-12-05 15:19
+
+I'm looking up the current text of the Lantern → lantern tree feature in Tessera Records, to see what needs updating.
