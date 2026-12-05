@@ -415,3 +415,26 @@ q1 it's not an important detail but you can adjust the record thanks
 ### Claude · 2026-12-05 15:22
 
 The record is saved, and Tessera Records reprinted the four documents that contain it. Next I'm committing those, then updating the handover and session text.
+
+I've updated the record and closed the session.
+
+**Lantern → lantern tree** is now version 18 in Tessera Records. Its behaviour now says:
+- "The portal, the blue orb, grows from that light first; then the tree grows from its base, piece by piece."
+- "Then its leaves grow, then its Lantern Pods. The opened sprout stays open a moment, then shatters where it stands, as a dried giant flower does."
+
+The record change also updated the four DOCS files that print this feature, and I committed and pushed them. Only those lines changed. The handover and the session text are updated and pushed.
+
+You've saved slider changes in the trial since v0.738.0. They aren't committed yet and will go in with the next version.
+
+---
+
+### Dani · 2026-12-05 15:27
+
+tessera claude chat log backup.
+can you make it close a lot faster. as soon as it's done working
+
+---
+
+### Claude · 2026-12-05 15:28
+
+The backup is [Back up Claude logs.bat](../../../claude-logs/Back%20up%20Claude%20logs.bat). It waits 1.5 seconds after copying before it closes. I'm removing that wait, then timing a run.
