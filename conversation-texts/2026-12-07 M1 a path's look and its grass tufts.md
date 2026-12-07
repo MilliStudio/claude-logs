@@ -777,6 +777,36 @@ Updating the README's path paragraph now.
 
 v0.780.0 is pushed, and all 265 tests pass. Updating the session's records once more.
 
+I've built your painting into v0.780.0. Your painting was clear, and the new edges are pushed; all 265 tests pass. I opened a picture in VS Code that shows your painting and the game side by side, at the same scale.
+
+**What I built, following your painting:**
+- **Grass above or left of a path on screen** gets shadows. Its edge is a low sawtooth of soft leaves in your mid green (#719e61), with dark ovals along it (#5f8e50).
+- **Grass below or right of a path** gets round lobes in the grass's own colour, with no shadows.
+- So the two sides never match, and you have your three colours: the grass, the mid green and the dark shadow.
+- Your edges reach only about 5–15 cm into the path. The old tufts reached up to 60 cm at your size of 1.45, which is a big reason they looked like ripped fabric.
+
+**What to know:**
+- "Above or left" follows the camera's north, so the shadows land on the same side of the screen everywhere on the island.
+- The slider is now called **Edge size** and starts at 1, which is the size you painted. M1 testing gets the 1 when you press Update M1 testing.
+- My first try had spiky leaf tips. Next to your painting they looked like feathers, so I made them lower and blunter.
+- Testing showed that outside a bend, the edge shapes could run on inside the grass, away from the path. They were invisible until the shadows made them dark. That's fixed.
+- Your two saves went in with this version: jump carry 0.8, and the giant flower on 6,-19 at 5.5 m tall, facing 338°.
+
+If you want the shadows on the other side of the path, that's a small change. I've also updated the session's records, the session text, the pictures and today's hours.
+
 ---
 
-Closed on 7 December 2026 at about 22:05: v0.771.0, v0.773.0, v0.774.0, v0.776.0, v0.778.0, v0.779.0 and v0.780.0 committed and pushed; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: Dani's verdict on v0.780.0's path edges, built from her third painting (a shaded side with leaves and shadows, a plain side with round lobes), then her answer on hops from a path at 7,-7.
+### Dani · 2026-12-07 22:01
+
+this works, good work!
+we can close
+
+---
+
+### Claude · 2026-12-07 22:01
+
+The clock says 22:01, so the "about 22:05" I wrote was ahead of time. I'll correct it to the real close time, 22:00.
+
+---
+
+Closed on 7 December 2026 at about 22:00: v0.771.0, v0.773.0, v0.774.0, v0.776.0, v0.778.0, v0.779.0 and v0.780.0 committed and pushed; Dani's verdict on v0.780.0's path edges, built from her third painting: "this works, good work!"; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: her answer on hops from a path at 7,-7.
