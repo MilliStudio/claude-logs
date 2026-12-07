@@ -538,6 +538,8 @@ The session text is saved. One gap: the template picture I opened for you isn't 
 
 The handover is pushed. Another session has uncommitted work in planet.js, so I left that file alone. Now the session's final text and its picture PDF.
 
+The clock says 20:31, but I wrote "about 20:45" as the closing time. Correcting that in the three places.
+
 ---
 
-Closed on 7 December 2026 at about 20:45: v0.771.0, v0.773.0 and v0.774.0 committed and pushed; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: Dani's play of the path's look and its Tuft size, and her answer on hops from a path at 7,-7.
+Closed on 7 December 2026 at about 20:30: v0.771.0, v0.773.0 and v0.774.0 committed and pushed; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: Dani's play of the path's look and its Tuft size, and her answer on hops from a path at 7,-7.
