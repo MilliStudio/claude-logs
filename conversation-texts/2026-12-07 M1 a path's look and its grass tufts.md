@@ -807,6 +807,44 @@ we can close
 
 The clock says 22:01, so the "about 22:05" I wrote was ahead of time. I'll correct it to the real close time, 22:00.
 
+Thanks, glad it works. The session is closed, and everything is pushed:
+
+- **The game:** v0.780.0 is saved and pushed. M1 testing gets it when you press Update M1 testing.
+- **Handover:** HISTORY.md has your "this works, good work!", and CLAUDE.md's next step is your answer on hops from the path at 7,-7.
+- **Time correction:** I had written the close as 22:05 in the commit before this one, but it was 22:00. HISTORY.md now gives the right time; the old commit message keeps its 22:05 because saved commits aren't changed.
+- **Bring in file:** today's 8 hours now cover v0.767.0 to v0.780.0. It also holds this session's picture PDF, with 12 pictures, including your painting and the side-by-side picture.
+- **Session text:** saved in claude-logs under "2026-12-07 M1 a path's look and its grass tufts".
+
+Nothing new for the design records, since the path's look is a test.
+
 ---
 
-Closed on 7 December 2026 at about 22:00: v0.771.0, v0.773.0, v0.774.0, v0.776.0, v0.778.0, v0.779.0 and v0.780.0 committed and pushed; Dani's verdict on v0.780.0's path edges, built from her third painting: "this works, good work!"; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: her answer on hops from a path at 7,-7.
+### Dani · 2026-12-07 22:05
+
+ok one last thing then 100% we can close. the end path, can you make it a circle like this
+
+![Dani's image 013](<../images/2026-12-07 M1 a path's look and its grass tufts/013 Dani.png>)
+
+---
+
+### Claude · 2026-12-07 22:06
+
+Your circle is about 2.5 times the path's width, which is about a whole tile across. I'm checking how path ends are drawn now.
+
+Building the circle now.
+
+Now the test, for the circle.
+
+Shell quoting broke that; nothing was written. Using the editor instead.
+
+The test passes. Now seeing it in the game.
+
+The chest's path now ends in a round clearing like your picture. Another path end in the top right shows it too. Taking a closer look.
+
+Your map saves came in while I worked (new path ends, some raises, and a leaf's tilt). They'll go in with this version. Updating the README.
+
+All 265 tests pass. Committing v0.781.0 with your map saves.
+
+---
+
+Closed on 7 December 2026 at about 22:15: v0.771.0, v0.773.0, v0.774.0, v0.776.0, v0.778.0, v0.779.0, v0.780.0 and v0.781.0 committed and pushed; Dani's verdict on v0.780.0's path edges, built from her third painting: "this works, good work!"; then, as one last thing, path ends ending in a circle (v0.781.0); a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: her answer on hops from a path at 7,-7.
