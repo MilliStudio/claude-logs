@@ -150,6 +150,43 @@ I got a detail wrong in that message to the other session. The second save is Fa
 
 Now saving the session's text and pictures to claude-logs.
 
+No pictures came up in this session, so there's no picture PDF. Committing the session text to claude-logs.
+
+The session is closed, at about 22:45. Two records are waiting for your yes, just above.
+
+- **Saved:** the HISTORY.md entry, the handover in CLAUDE.md, and this session's text in claude-logs. All are committed and pushed. The session had no pictures, so there's no picture PDF.
+- **Hours:** today's 8 hours in the Bring in file now cover v0.767.0 to v0.783.0.
+- **Your two newest saves,** path Edge size 2.1 and Fades to 5%, aren't committed yet. The path session is making v0.784.0 next and will commit them with it. I've told it about both.
+- **Tessera Records:** I'll enter the two entries above (the new decision and the one-line change to the camera list) as soon as you say yes. Tell me if you want the why worded differently.
+
 ---
 
-Closed on 7 December 2026 at about 22:45: v0.783.0 committed and pushed (leaves, tiles and walls fade while they hide the player, beside the tilt; Fades what hides you turns fading off), and the path session's v0.782.0 merged into main and pushed; today's hours in the Bring in file name v0.767.0 to v0.783.0. Waiting for Dani: her yes to the two Tessera Records entries proposed at the end (a decision, Leaves, tiles and walls turn see-through too, and one line of the camera baseline). Next: her play of the fading, and Tilts when something hides more than raised from her 10%.
+### Dani · 2026-12-07 22:42
+
+you did an amazing job thanks
+
+---
+
+### Claude · 2026-12-07 22:42
+
+Thank you, Dani. The two Tessera Records entries are still waiting. Say yes whenever you want them entered.
+
+---
+
+### Dani · 2026-12-07 22:42
+
+oyes you can commit them
+
+---
+
+### Claude · 2026-12-07 22:42
+
+Entering both now. First I'll check how earlier sessions created a decision through the records API.
+
+Tessera Records wrote the change into the design documents in DOCS. Checking that diff before I commit it.
+
+Both records are entered, and the design documents are committed. Updating HISTORY.md, the handover and the session text to match.
+
+---
+
+Closed on 7 December 2026 at about 22:45: v0.783.0 committed and pushed (leaves, tiles and walls fade while they hide the player, beside the tilt; Fades what hides you turns fading off), and the path session's v0.782.0 merged into main and pushed; today's hours in the Bring in file name v0.767.0 to v0.783.0. Entered in Tessera Records at about 22:43, with Dani's yes: the decision Leaves, tiles and walls turn see-through too, and the camera line of the design text's current baseline (Tessera DOCS 7180a2f). Next: her play of the fading, and Tilts when something hides more than raised from her 10%.
