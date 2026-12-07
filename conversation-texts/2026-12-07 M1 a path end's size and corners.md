@@ -182,4 +182,4 @@ Committing the handover, then the session text.
 
 ---
 
-Closed on 7 December 2026 at about 22:55: v0.782.0 (End circle size) and v0.784.0 (a path end's clearing sharp or round with the bend sliders, with Dani's saves Edge size 2.1 and Fades to 5%) committed and pushed, built in the worktree end-circle-size (removed); today's hours in the Bring in file name v0.767.0 to v0.784.0. Next: her play of path ends with the new sliders; whether a sharp path end should be a hexagon (Claude's choice).
+Closed on 7 December 2026 at about 22:50: v0.782.0 (End circle size) and v0.784.0 (a path end's clearing sharp or round with the bend sliders, with Dani's saves Edge size 2.1 and Fades to 5%) committed and pushed, built in the worktree end-circle-size (removed); today's hours in the Bring in file name v0.767.0 to v0.784.0. Next: her play of path ends with the new sliders; whether a sharp path end should be a hexagon (Claude's choice).
