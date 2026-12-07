@@ -540,6 +540,63 @@ The handover is pushed. Another session has uncommitted work in planet.js, so I 
 
 The clock says 20:31, but I wrote "about 20:45" as the closing time. Correcting that in the three places.
 
+The session is closed, and everything is pushed.
+
+- **Tessera Records:** I added the decision "A path's bend turns in a corner", dated 6 November, under World and narrative.
+- **Bring in file:** 8 hours for today and this session's pictures (one PDF) are waiting for your Bring in button.
+- **Handover:** the HISTORY.md entry and CLAUDE.md's status are updated, and the session's text is saved in claude-logs.
+- **One gap:** the template picture I showed you isn't in the pictures PDF, because the tool that collects them can't read a folder path with spaces. The template itself is safe in `Tessera\concept art\path template`.
+
+Closed at about 20:30. Next time: how the paths and Tuft size feel when you play them, and your answer on hops from a path at 7,-7.
+
 ---
 
-Closed on 7 December 2026 at about 20:30: v0.771.0, v0.773.0 and v0.774.0 committed and pushed; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: Dani's play of the path's look and its Tuft size, and her answer on hops from a path at 7,-7.
+### Dani · 2026-12-07 20:39
+
+before we close can you enhanve to this
+
+![Dani's image 008](<../images/2026-12-07 M1 a path's look and its grass tufts/008 Dani.png>)
+
+---
+
+### Claude · 2026-12-07 20:40
+
+I'll rebuild the tufts to match this painting. First I'm measuring its colours and shapes: the leaf greens, the lighter centres and the shadows on the floor.
+
+Again: [image 008](<../images/2026-12-07 M1 a path's look and its grass tufts/008 Dani.png>)
+
+---
+
+### Dani · 2026-12-07 20:39
+
+(sent while Claude was working) i added more colors. would that cause issues?
+
+(sent while Claude was working) there are no straight lines between the tuffts as they cover the entire path line. the straight parts before were making the grass look shredded
+
+---
+
+### Claude · 2026-12-07 20:42
+
+The other session just saved v0.775.0, and key.js has an unsaved change. Checking it before I touch that file.
+
+key.js is ready. Now the tuft shapes, lighter ovals and shadows in planet.js.
+
+One more case: next to a tile's south side, a shadow can reach past the side and get cut off in a straight line. Making those shadows shift less instead.
+
+Code is in. Checking it in the game.
+
+That matches your painting: rounded tufts in the grass's green, lighter ovals, olive shadows on the path, and no bare stretches. Now tests and the README.
+
+The one failure is the check that fails by design until the commit, as before. Checking that the planet.js changes are only mine.
+
+Another session is changing hops in planet.js right now, and that work isn't committed yet. I'll commit only my parts of the file and leave theirs in place. First, the README.
+
+Now staging only my hunks of planet.js, then committing.
+
+v0.776.0 is pushed, and all 265 tests pass. The other session's hop work is still uncommitted and untouched. Showing you the result, then closing the session again.
+
+![Claude's image 009](<../images/2026-12-07 M1 a path's look and its grass tufts/009 Claude to Dani.png>)
+
+---
+
+Closed on 7 December 2026 at about 20:50: v0.771.0, v0.773.0, v0.774.0 and v0.776.0 committed and pushed; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: Dani's play of the path's tufts and their Tuft size (1.45 saved; × 1 is her second painting's size), and her answer on hops from a path at 7,-7.
