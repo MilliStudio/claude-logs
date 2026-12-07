@@ -702,6 +702,81 @@ Updating today's records for v0.778.0 and v0.779.0. Next I'll report on the new 
 
 Saving the session's text and pictures to claude-logs.
 
+The text grew by the new exchanges only, and the earlier part is intact. Now the picture book and the claude-logs commit.
+
+One picture record for the session, no duplicate. Committing claude-logs.
+
+I've finished v0.779.0: the two sides of a path no longer mirror each other. It's committed, pushed, and all 265 tests pass.
+
+- **The grass east of a path** reaches in with long tufts that lean hard, 30–50°, toward the tile's north.
+- **The grass west of a path** has shorter, rounder tufts that point almost straight across.
+- **Paths running east–west** get a mix of the two on each side.
+
+The picture I opened in VS Code shows the long, leaning tufts on one side and the round ones on the other.
+
+Try it with **Tuft size 1** first. Your saved 1.45 draws the tufts 45% bigger than you painted them, which makes them look heavier.
+
+If it still looks off, the other options stand: no tufts (Tuft size 0), a few big gentle waves, a worn rounded edge, or tuft models you make in Blender.
+
+M1 testing gets v0.779.0 when you press Update M1 testing.
+
+I also updated the session's records and pushed them:
+- HISTORY.md and CLAUDE.md now cover v0.778.0 and v0.779.0.
+- Today's 8 hours in the Bring in file now list versions up to v0.779.0.
+- The session's text and pictures are in claude-logs, and the picture PDF record in the Bring in file has been replaced, not added twice.
+
 ---
 
-Closed on 7 December 2026 at about 21:15: v0.771.0, v0.773.0, v0.774.0, v0.776.0, v0.778.0 and v0.779.0 committed and pushed; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: Dani's verdict on v0.779.0's tufts, different on the path's two sides, tried with Tuft size 1 (1.45 saved); if still not, Claude's other suggestions. Then her answer on hops from a path at 7,-7.
+### Dani · 2026-12-07 21:35
+
+no i still don't like it. is this one clear?
+two sides and three colors. make sure the sides aren't identical. one has shadows the other doesn't
+is it possible to try get it as identical as possible
+
+![Dani's image 011](<../images/2026-12-07 M1 a path's look and its grass tufts/011 Dani.png>)
+
+---
+
+### Claude · 2026-12-07 21:35
+
+Zooming into your painting to read its shapes and colours.
+
+Measuring your painted shapes in metres, using the path's 1.35 m width as the ruler.
+
+Your edges are much lower than my tufts: they reach only about 5–15 cm into the path, while mine reach up to 60 cm at your 1.45 size. Checking the scale against a tile's size before I build.
+
+Map north turns up to about 48° from true north on a typical tile, so I'll set the shaded side by the map's up and left, matching your screen. Building it now.
+
+Now writing the new rules into key.js.
+
+Now the game code. First the colours and the import.
+
+Now the shapes themselves: replacing the tuft code with the two sides' edges.
+
+A giant flower function already has that name; renaming mine.
+
+Tests pass, apart from the one that waits for the commit. Now looking at it in the game from above, as in your screenshot.
+
+Now the helper, placed before inPiece, and the blunter leaf.
+
+The loose shadow is gone. Now comparing the whole view with your painting at the same scale.
+
+Now a side-by-side with your painting at the same scale.
+
+Side by side, my shaded side is too spiky: the leaf tips stick out like feathers, and yours stay low and soft. Your round side and my plain side already look alike. Lowering and widening the leaves.
+
+Closer now. Your shaded edges are low and soft, with dark ovals along them, and mine match that much better. Checking the normal low camera and another spot for faults.
+
+Both views look right: the low camera shows the edges softly, and the shaded sides fall up and left everywhere. Now the README, then the version.
+
+All the game-code changes are mine. Your saves (jump carry 0.8, and the giant flower on 6,-19) go in with this version, as usual. Checking whether their notes name the old values.
+
+Updating the README's path paragraph now.
+
+![Claude's image 012](<../images/2026-12-07 M1 a path's look and its grass tufts/012 Claude to Dani.png>)
+
+v0.780.0 is pushed, and all 265 tests pass. Updating the session's records once more.
+
+---
+
+Closed on 7 December 2026 at about 22:05: v0.771.0, v0.773.0, v0.774.0, v0.776.0, v0.778.0, v0.779.0 and v0.780.0 committed and pushed; a decision, "A path’s bend turns in a corner", entered in Tessera Records; 8 hours for 7 December in the Bring in file. Next: Dani's verdict on v0.780.0's path edges, built from her third painting (a shaded side with leaves and shadows, a plain side with round lobes), then her answer on hops from a path at 7,-7.
