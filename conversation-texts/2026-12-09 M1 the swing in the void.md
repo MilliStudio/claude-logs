@@ -136,4 +136,4 @@ v0.796.0 is committed (18:45), labelled and pushed. Now I'm closing the session:
 
 ---
 
-Closed on 9 December 2026 at about 18:55: v0.796.0 (Transport onto a void tile goes to the nearest place to stand; the floating pose and the breeze only with In the void at floats; with Dani's Grass colour save #65ae99) committed and pushed; no Tessera Records entries (a fix). Next: her play of Transport onto void tiles beside the clouds and far out in the void.
+Closed on 9 December 2026 at about 18:50: v0.796.0 (Transport onto a void tile goes to the nearest place to stand; the floating pose and the breeze only with In the void at floats; with Dani's Grass colour save #65ae99) committed and pushed; no Tessera Records entries (a fix). Next: her play of Transport onto void tiles beside the clouds and far out in the void.
