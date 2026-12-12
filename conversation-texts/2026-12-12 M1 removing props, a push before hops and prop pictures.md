@@ -338,6 +338,46 @@ Writing the HISTORY.md entry and the status now, then the conversation text and 
 
 Now the conversation text and the picture book.
 
+The session is closed and everything is saved and pushed to GitHub.
+
+- **HISTORY.md** has an entry for this session, covering v0.814.0 to v0.818.0 with your quotes, the tests and what to try.
+- **CLAUDE.md status** now lists those five versions to play next. It also notes that v0.816.0 is the point to go back to if the push before hops causes trouble.
+- **I also noted something I found while testing:** opening the map editor freezes the game for about 1 second. It already did this before today's changes, and I didn't change it.
+- **The conversation text** is saved in claude-logs as "2026-12-12 M1 removing props, a push before hops and prop pictures".
+- **The Bring in file** now has the PDF of your one pink box screenshot. Press Bring in when you like.
+- **Tessera Records:** I entered nothing. The prop changes are trial tools, so they get no records.
+
+Should I add the push before hops onto a ledge to the hop feature's text in Tessera Records?
+
 ---
 
-Closed on 12 December 2026 at about 20:15: v0.814.0 (Remove prop asks Sure? first), v0.815.0 (Remove the one here), v0.816.0 (no prop marks on the map, no Map colour), v0.817.0 (a push before hops onto a ledge; v0.816.0 is the point before it) and v0.818.0 (the pink box with only Appears, Put one here and Remove the one here side by side, the red ✕, pictures for the props' tools) committed and pushed. Tessera Records: nothing entered; adding the push to the hop feature's text offered. Hours for 12 December not given.
+### Dani · 2026-12-12 22:39
+
+I also noted something I found while testing: opening the map editor freezes the game for about 1 second. It already did this before today's changes, and I didn't change it.
+Is it a bug to be fixed?
+
+yes add hop to tr
+
+---
+
+### Claude · 2026-12-12 22:39
+
+Adding the push to the hop feature in Tessera Records first. Then I'll look at what the map editor does in that 1 second, so I can answer properly.
+
+Now finding the hop feature in Tessera Records.
+
+The changes for the Jump and hop feature are written. Checking that each one fits the current text before saving.
+
+Saved in Tessera Records. Checking that both read back.
+
+Both are in. Now the 1-second freeze: profiling what the game does while the map editor opens.
+
+Running the profile in the hidden browser now. It loads the game, opens the map editor, and records where the time goes. Nothing is saved.
+
+The profile shows where the time goes. Updating the close notes for the Tessera Records entries before I answer.
+
+Dani's own save (Push at an edge, 0.35 → 0.4 s) stays for the next version, as the rules say. Committing the notes and saving the conversation text again.
+
+---
+
+Closed on 12 December 2026 at about 20:40: v0.814.0 (Remove prop asks Sure? first), v0.815.0 (Remove the one here), v0.816.0 (no prop marks on the map, no Map colour), v0.817.0 (a push before hops onto a ledge; v0.816.0 is the point before it) and v0.818.0 (the pink box with only Appears, Put one here and Remove the one here side by side, the red ✕, pictures for the props' tools) committed and pushed. Tessera Records: the decision A hop onto a ledge waits for a push; a hop across a gap doesn’t, and Jump and hop, version 25. Dani's save of Push at an edge, 0.4 s, waits for the next version. Hours for 12 December not given.
