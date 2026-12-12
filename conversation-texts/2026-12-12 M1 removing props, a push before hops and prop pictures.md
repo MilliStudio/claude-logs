@@ -378,6 +378,39 @@ The profile shows where the time goes. Updating the close notes for the Tessera 
 
 Dani's own save (Push at an edge, 0.35 → 0.4 s) stays for the next version, as the rules say. Committing the notes and saving the conversation text again.
 
+Fixing the times: Dani's last message came at 22:39, not 20:20.
+
+**The freeze isn't a bug.** Nothing breaks. The game just waits while the map editor gets ready. The editor runs inside the game's window and shares its processing, so when it starts up, the game stops for that moment.
+
+- **It happens once per load.** The editor starts up the first time you open it after the game loads. After that, closing and opening it again should be instant. I read that in the code but didn't time it.
+- **What takes the time:**
+  - About a third goes to drawing the pictures on its tool buttons for key items and harvestables, all at once.
+  - About a fifth goes to building its own copy of the planet's tiles, even though the game already has one.
+  - About a tenth goes to drawing the map.
+
+**My recommendation:** fix the pictures part. They would be drawn one at a time in quiet moments, the way the props' pictures are now (v0.818.0), and would show as grey squares for a moment first. It's a small, safe change and should cut the freeze by about a third. I'd leave the tiles alone, because sharing them changes how the editor builds its map, and that's riskier for what it saves.
+
+**Tessera Records:**
+- I added a new decision, "A hop onto a ledge waits for a push; a hop across a gap doesn't" (12 December 2026). Its reason is my proposal, so check it.
+- I updated the Jump and hop feature to version 25. The push is now in its controls, its Hops section and its table.
+- I added a decision, not just the feature text, because the older decision "Hops are back" says hops happen "at once, with no wait". This new decision replaces that part.
+
+I also saw your save of Push at an edge, now 0.4 s. It will go in with the next version. The close notes and conversation text are updated and pushed.
+
+Should I make the map editor draw its key item and harvestable pictures in quiet moments, to shorten the freeze when it first opens?
+
 ---
 
-Closed on 12 December 2026 at about 20:15, and again at about 22:50 after the hop went into Tessera Records: v0.814.0 (Remove prop asks Sure? first), v0.815.0 (Remove the one here), v0.816.0 (no prop marks on the map, no Map colour), v0.817.0 (a push before hops onto a ledge; v0.816.0 is the point before it) and v0.818.0 (the pink box with only Appears, Put one here and Remove the one here side by side, the red ✕, pictures for the props' tools) committed and pushed. Tessera Records: the decision A hop onto a ledge waits for a push; a hop across a gap doesn’t, and Jump and hop, version 25. Dani's save of Push at an edge, 0.4 s, waits for the next version. Hours for 12 December not given.
+### Dani · 2026-12-12 22:47
+
+the freeze is barely noticable
+
+---
+
+### Claude · 2026-12-12 22:47
+
+Then I'll leave it alone. I'm noting your answer so it isn't raised again.
+
+---
+
+Closed on 12 December 2026 at about 20:15, and again at about 22:50 after the hop went into Tessera Records: v0.814.0 (Remove prop asks Sure? first), v0.815.0 (Remove the one here), v0.816.0 (no prop marks on the map, no Map colour), v0.817.0 (a push before hops onto a ledge; v0.816.0 is the point before it) and v0.818.0 (the pink box with only Appears, Put one here and Remove the one here side by side, the red ✕, pictures for the props' tools) committed and pushed. Tessera Records: the decision A hop onto a ledge waits for a push; a hop across a gap doesn’t, and Jump and hop, version 25. Dani's save of Push at an edge, 0.4 s, waits for the next version. Hours for 12 December not given. The map editor's freeze as it first opens left as it is (Dani: "the freeze is barely noticable").
