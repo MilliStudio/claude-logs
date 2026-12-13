@@ -671,6 +671,44 @@ Now CLAUDE.md's status:
 
 Now the session's text and pictures for claude-logs:
 
+Text and pictures saved. Now the picture book:
+
+The real time is 21:29, not the 21:45 I wrote, so I'm correcting the close time:
+
+Everything you asked for is done and pushed, and the session is closed.
+
+**The wing (v0.824.0).** The wings now spread the way your pictures show: flat out to the sides, swept back, with the cogs lying on them. To get this, the game needs one extra object from you in Blender. Your current file doesn't have it yet, so for now the wings still spread the old way. Here is how to add it:
+1. In M1 trial, press Update M1 testing, then restart Blender so it picks up the add-on update.
+2. Select `wing`, press Alt+D, then right-click so the copy stays where it is.
+3. Press F2 and rename the copy `wing-spread`.
+4. Press R and rotate it into the spread pose. Don't scale it, and don't move its origin.
+5. Press Game check, then Send to game.
+
+You only need to do this for the wing: the cog and its light follow it. I filmed the bird waking, hopping and landing slowly, and the wings never jumped between poses. The switch between dormant and standing is still an instant cut, as before.
+
+**The lit parts (v0.825.0).** When the lights are off, the head, the teeth and the cog light show their own pale blue, shaded like the rest of the bird, with no glow. When the bird wakes, they glow as before.
+
+**Hours.** 4 hours each for 6, 9, 11, 12 and 13 December are in the Bring in file, along with today's pictures.
+
+**Q1.** In Tessera Records I propose new text for the feature Unlock with a floating object. Only the feature text changes and no decisions are added, because these are additions:
+- "A wayfinder sits still on its waypoint, its head bowed, facing…" becomes "A wayfinder sits dormant on its waypoint, lying down, facing…"
+- "it lifts its head, hops and spreads its wings" becomes "it stands up, hops and spreads its wings, its shoulder cogs swinging out with them"
+- "The light in each of its shoulder cogs glows blue while it wakes and travels to a waypoint, and is dark while it waits on one" becomes "The light in each of its shoulder cogs glows blue while it wakes and travels to a waypoint, with the lights on its head and on the cogs' teeth. After it lands on the next waypoint, they stay on for half a second, then flicker out. While it waits, they are off: pale blue, unlit."
+- Two new rows in the table: "Lights stay on after it lands: 0.5 s" and "Lights flicker out over: 0.6 s".
+
+I recommend yes.
+
+**Q2.** You asked earlier for the dormant eyes to match the cog light when it's off. That colour is now pale blue instead of dark, so I made the eyes follow it. I recommend keeping it that way. If you'd rather keep them dark, that's a one-line change.
+
+Should I enter the Q1 text into Tessera Records, and should the dormant eyes stay pale blue (Q2)?
+
 ---
 
-Closed on 13 December 2026 at about 21:30: v0.819.0 (the dormant pose, no bow for a model), v0.820.0 (the lamps), v0.821.0 (the light stays on half a second after landing, then flickers out), v0.822.0 (the cog rides on the wing), v0.823.0 (the dormant eyes), v0.824.0 (the wings spread as a wing-spread lies, and never jump; add-on 1.23.0) and v0.825.0 (off, the lit parts show their material's base colour). Hours for 6, 9, 11, 12 and 13 December, 4 each, wait in the Bring in file. Changes to Unlock with a floating object in Tessera Records were proposed in chat, waiting for Dani's yes. M1 testing is at v0.820.0 until Dani presses Update M1 testing.
+### Dani · 2026-12-13 21:31
+
+skip the tr
+don't change the eye color anymore
+
+---
+
+Closed on 13 December 2026 at about 21:30: v0.819.0 (the dormant pose, no bow for a model), v0.820.0 (the lamps), v0.821.0 (the light stays on half a second after landing, then flickers out), v0.822.0 (the cog rides on the wing), v0.823.0 (the dormant eyes), v0.824.0 (the wings spread as a wing-spread lies, and never jump; add-on 1.23.0) and v0.825.0 (off, the lit parts show their material's base colour). Hours for 6, 9, 11, 12 and 13 December, 4 each, wait in the Bring in file. No Tessera Records entries (Dani: "skip the tr"); the dormant eyes stay pale blue (Dani: "don't change the eye color anymore"). M1 testing is at v0.820.0 until Dani presses Update M1 testing.
