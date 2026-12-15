@@ -137,7 +137,38 @@ I have what I need for the records. Now writing the HISTORY.md entry and the sta
 
 Writing the HISTORY.md entry and the status lines now.
 
-Saving the session text next. First, here are the Tessera Records entries I propose. None are entered yet; they wait for your yes.
+The session log hasn't recorded the proposal message yet, so I'll add it to the saved text by hand, word for word.
+
+No pictures came up in this session, so there's no picture book to make. Committing and pushing the session text to claude-logs.
+
+Session text saved and pushed. Now removing the worktree, starting with the link to the main folder's packages, so removing the worktree can't touch the real ones.
+
+The main folder already has every commit of mine (it's at f6b91c5). Removing the package link, then the worktree.
+
+The session is closed, and everything is saved:
+
+- **Handover:** my entry is at the top of HISTORY.md, and the status in CLAUDE.md has two new lines. One says the records below wait for your yes; the other is your next play: claiming from each machine once you've pressed **Update M1 testing**. Both are on GitHub, and the main folder has them.
+- **Session text:** saved in claude-logs as "2026-12-15 M1 what a machine makes flies to the player" and pushed. You saw no pictures this session, so there's no picture book.
+- **Worktree:** removed. All its versions are in main. The other conversation knows about every commit.
+
+The Tessera Records entries I listed above are waiting for you:
+- the decision "What a machine makes flies to the player", with a reason I suggested for you to check
+- a line in **Produce in the apparatus**
+- a line in **Upgrade a tool**
+
+Shall I enter those three Tessera Records entries as written?
+
+---
+
+### Dani · 2026-12-15 18:42
+
+i can't find the records
+
+---
+
+### Claude · 2026-12-15 18:42
+
+You can't find them in Tessera Records because I haven't entered them yet: they wait for your yes. I put the list in a message partway through the close, and it may have been easy to miss. Here it is again.
 
 **1. New decision: What a machine makes flies to the player**
 I'd file it with the Gatherer's Kit and tools decisions, beside your decision of 2 November, "obtaining non harvestable objects animation". M1 M2 M3, 15 December 2026, decided by Dani.
@@ -153,8 +184,135 @@ I'd file it with the Gatherer's Kit and tools decisions, beside your decision of
 - **Upgrade a tool**, after "The player taps it to get the upgraded tool.":
   "The tool flies from the top of the forge to the player, in its look at its new level, as a key item does when taken, and they spin round and hop."
 
-**3. No entries for:** the test hook and the worktree, which are trial tools.
+Shall I enter these three entries in Tessera Records as written?
 
 ---
 
-Closed on 15 December 2026 at about 18:55: v0.843.0 (what a machine makes rose out of it, floated and flew to the player, then the spin and hop) and v0.846.0 (it flies straight to the player as it is claimed, as a key item does), in the worktree machine-gifts, beside the main folder's session on the lag spike (v0.844.0, v0.845.0), which fast-forwarded the main folder each time. Tessera Records entries proposed, waiting for Dani's yes. M1 testing gets it when Dani presses Update M1 testing.
+### Dani · 2026-12-15 18:42
+
+i meant i couldn't find them here
+
+---
+
+### Claude · 2026-12-15 18:42
+
+I see. The first time, I wrote the list in the middle of the close, between steps, where it was easy to miss. It's now in my last message above, in full: the decision "What a machine makes flies to the player", and the new lines in **Produce in the apparatus** and **Upgrade a tool**.
+
+Shall I enter those three entries in Tessera Records as written?
+
+The other conversation has closed too. It took in my handover lines and kept my HISTORY.md entry in its own close, and everything is on GitHub.
+
+The three Tessera Records entries in my message above still wait for your yes.
+
+---
+
+### Dani · 2026-12-15 18:44
+
+the additions to the docs are repetition. isn't there a section about items and deliveries that state how they are received from mahines, chests, in the world or harvestablels?
+
+---
+
+### Claude · 2026-12-15 18:44
+
+I'll look for a shared section on how items reach the player.
+
+You're right that the two lines repeat each other. There isn't a separate section on items and deliveries in Tessera Records, though. The closest is the feature **Take a key item**. It already holds the shared part: the item flies to the player, then the spin and hop, with the flight's numbers. **Find the Gatherer's Kit** and **Open a chest** both point to it. Harvesting's drops are different: they burst out first and there's no spin, so they stay in **Gather a resource**.
+
+So I recommend putting the machines in **Take a key item** too, with a short pointer from each machine feature instead of repeating the behaviour:
+
+**1. Take a key item:** one sentence added after the one about chests (an addition):
+"What a machine makes comes the same way when the player claims it: it flies from the top of the machine, and they spin round and hop once it reaches them (see Produce in the apparatus and Upgrade a tool)."
+
+**2. Pointers in the machine features:** an existing sentence rewritten in each.
+- **Produce in the apparatus:** "The player taps it to get the result." becomes "The player taps it to get the result, which flies to them (see Take a key item)."
+- **Upgrade a tool:** "The player taps it to get the upgraded tool." becomes "The player taps it to get the upgraded tool, which flies to them in its look at its new level (see Take a key item)."
+
+**3. The decision "What a machine makes flies to the player"** stays as I proposed it. Decisions are kept separately from the design text, as the record of what was decided.
+
+Shall I enter these three as written?
+
+---
+
+### Dani · 2026-12-15 18:46
+
+no. they need a section, receiving items and resources. they should be features. there has to be a delivery feature about the stream
+
+---
+
+### Claude · 2026-12-15 18:46
+
+I'll check what Tessera Records already has on deliveries and its list of sections before proposing anything.
+
+Right: there's no such section in Tessera Records now. How items reach the player is spread over five features in three sections:
+
+| How the player gets or gives items | Where it's written now |
+|---|---|
+| A harvest's drops burst out and fly to the player | Gather a resource (Gathering, resources and refining) |
+| What a chest holds rises, floats, flies, then the spin and hop | Open a chest (Gathering, resources and refining) |
+| A key item in the world flies to the player, then the spin and hop | Take a key item (Environmental interactions and puzzles) |
+| What a machine makes | Nowhere yet |
+| The delivery stream: what the player carries flies into what needs it | Supply a dormant object (Restoration) |
+
+There's no feature for the delivery stream on its own. It's part of **Supply a dormant object**, and **Restore a machine in pieces** and **Feed a Guardian** describe it again in short.
+
+My proposal is a new section **Game › Receiving items and resources**, after Gathering, resources and refining, with five features:
+
+1. **Receive from a harvestable**: how the drops burst out and fly to the player, and the numbers over the harvestable. The text moves word for word out of **Gather a resource**, which keeps the harvesting itself and points here.
+2. **Receive from a chest**: what a chest holds rises, floats for a second and flies to the player, then the spin and hop. The text moves out of **Open a chest**, which keeps the lid, the grass and the harvestables and points here.
+3. **Receive from a machine** (new): what a machine makes flies from its top to the player as they claim it, then the spin and hop. One item flies for a batch, and a tool flies in its look at its new level. **Produce in the apparatus** and **Upgrade a tool** point here.
+4. **Take a key item**: moved whole from Environmental interactions and puzzles. It keeps the spin and hop and its numbers, and the other three point to it for them.
+5. **Deliver** (new): the stream itself. Items fly along the deliveries' arc and count as each lands. The delivery stops when the player moves out of reach. More than 10 of a kind fly as fewer items, and key items fly one by one. The text moves out of **Supply a dormant object**, which keeps the tally and the waking and points here, as **Restore a machine in pieces** and **Feed a Guardian** will.
+
+The decision "What a machine makes flies to the player" stays as I proposed it.
+
+Q1. Deliver is giving, not receiving. Should it go in this section too? I recommend yes, because it's the same flight the other way, and the section's name can stay as you said it.
+
+If you say yes, I'll move the existing text word for word, write the machine feature from the decision, add the pointers, enter the decision, and then tell you what changed.
+
+---
+
+### Dani · 2026-12-15 18:49
+
+approved. thanks
+
+---
+
+### Claude · 2026-12-15 18:49
+
+Approved, so I'll do all of it now. First, how the Tessera Records API creates sections and features.
+
+I have the API. Now reading the remaining features that point to deliveries, and how other sections are defined, so the moved text lands word for word.
+
+Reading the game's own description of the delivery stream, so the Deliver feature describes it as it plays.
+
+I have all the text. Checking how a new record's milestones are given to the API before writing.
+
+Checking the design documents' repository before the change, so afterwards I commit only what this change writes.
+
+Writing the Tessera Records changes as one script. I'll run it once without saving, to check every replacement finds its text.
+
+The check passed: every moved passage was found once, word for word. Saving now.
+
+Saved. Checking the section's order and its five features as Tessera Records now has them.
+
+Everything is in Tessera Records. Now committing the design documents it printed to the Tessera repository.
+
+The new features may not print anywhere yet: the design documents list their entries, and the new section has none. Checking.
+
+Putting the five new features into the design documents so their text prints; checking how documents save first.
+
+Dry run looks right; saving the section heading and the two document lists now.
+
+The features print in the master and the TDD; checking the features list file, which prints them at another heading level.
+
+Everything prints. Committing and pushing the design documents.
+
+Now updating the trial's handover (HISTORY.md and CLAUDE.md) to say the entries are in.
+
+Adding one line to CLAUDE.md about where receiving is described, then committing.
+
+Updating the session's text in claude-logs with the messages since it was saved.
+
+---
+
+Closed on 15 December 2026 at about 19:00: v0.843.0 (what a machine makes rose out of it, floated and flew to the player, then the spin and hop) and v0.846.0 (it flies straight to the player as it is claimed, as a key item does), in the worktree machine-gifts, beside the main folder's session on the lag spike (v0.844.0, v0.845.0), which fast-forwarded the main folder each time. Tessera Records, at Dani's yes: a new section, Game › Receiving items and resources, with the features Receive from a harvestable, Receive from a chest, Receive from a machine, Take a key item and Deliver; pointers to them in the features the text moved out of; and the decision What a machine makes flies to the player. M1 testing gets the change when Dani presses Update M1 testing.
