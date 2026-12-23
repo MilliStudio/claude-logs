@@ -2890,6 +2890,59 @@ I'm writing the Tessera Records proposals and updating the handover. Next I'll c
 
 Now the handover in the Tessera file: the website's state and the public name.
 
+Now taking the password you pasted on 20 December out of the saved text, without printing it.
+
+That screenshot shows part of the password WordPress generated for the new account, behind the menu. It's only a fragment and that password has since been changed, but I'm covering it anyway.
+
+The session is saved and pushed:
+- **Saved text:** your messages and mine are in `claude-logs\conversation-texts\2026-12-22 The website's new texts, The Wild Lantern and DM Custom SEO.md`. I took out the password you pasted on 20 December. One of your screenshots showed part of the new account's first password, so I covered that too.
+- **Pictures:** the session's pictures are a PDF, waiting in the Bring in file.
+- **Handover:** the Tessera file now records the website, its public name, the closed shop and what's left for you to do.
+
+**For Tessera Records**, I propose three decisions and one to-do. The business plan already got your education and history on 21 December.
+
+1. **Decision (21 December 2026): the game's public name is The Wild Lantern.**
+   - Text: For now, the game is called The Wild Lantern in public. Its full name is Tessera: The Wild Lantern. "Tessera" isn't used in public: not on the website, in bios, web addresses or picture file names.
+   - Why: the game needs an identity, and a name works better than "my game". Tessera is kept back because it's a strong name. The Wild Lantern also matches the accounts' handle, vildlykta.
+   - It replaces the 19 December decision whose bios say "Now making Tessera".
+2. **Decision (20–21 December 2026): danimilli.com shows Dani and her game, and the shop closes.**
+   - Text: The site shows Dani as an illustrator, information designer and concept artist with a programming background, and The Wild Lantern. The shop closes. Prints and products are sold only through Redbubble. No commissions or custom orders.
+   - Why: publishers, programmers and players should see the game and its maker, not a pattern shop. Dani wants complete freedom when she makes art.
+3. **Decision (21 December 2026): how AI use is told in public.**
+   - Text: The FAQ says Dani draws and paints all the art herself and models it in Blender. An AI coding agent writes the prototype's code. The finished game will be built from scratch in Unity.
+   - Why: people ask, and a plain answer keeps trust in hand-made art.
+4. **To-do: check the name The Wild Lantern** against other games, the app stores, trademarks and web addresses. The earlier name, Waking Atlas, turned out to be taken.
+
+Shall I add these four entries to Tessera Records?
+
 ---
 
-Closed on 22 December 2026 at about 15:45: danimilli.com rebuilt around Dani and The Wild Lantern, the game's public name (Tessera stays out of public use). The shop is closed; prints only through Redbubble; no commissions. DM Custom SEO 1.5.0 is on the site, and every SEO element is sent and checked: titles, descriptions, preview pictures, alt texts, Schema (with the game page's VideoGame), redirects of the old addresses, picture pages. The business plan's education and history are in Tessera Records (version 4). Left for Dani: the tagline in Settings › General, and Search Console's sitemap (look again in a day or two; remove the old sitemap_index.xml).
+### Dani · 2026-12-23 15:05
+
+yeah go ahaead
+
+---
+
+### Claude · 2026-12-23 15:05
+
+Adding them now. First I'm checking how Tessera Records takes decisions and to-dos.
+
+I'm reading the social media decisions of 19 December, to write the new ones in the same form.
+
+Decisions go in through the design API. The to-do goes in the Bring in file, so I'm checking that file's format for to-dos.
+
+The to-do needs the Tessera project's id, so I'm reading it from the app's data, read-only.
+
+Writing the three decisions now.
+
+Now the to-do and the project's name go into the Bring in file.
+
+Checking the two new entries the way the Bring in page will, on a copy of the database.
+
+Both entries pass. Another session has made DM Custom SEO 1.6.0 since, so I'm checking that my handover note still matches.
+
+Saving the conversation again so it includes these last steps, then pushing.
+
+---
+
+Closed on 23 December 2026 at about 15:09: danimilli.com rebuilt around Dani and The Wild Lantern, the game's public name (Tessera stays out of public use). The shop is closed; prints only through Redbubble; no commissions. DM Custom SEO 1.5.0 went on the site on 22 December, and every SEO element was sent and checked: titles, descriptions, preview pictures, alt texts, Schema (with the game page's VideoGame), redirects of the old addresses, picture pages. In Tessera Records: the business plan's education and history (version 4, 21 December), and three decisions of 21 December under Research and audience (the public name, the website and the shop, how AI use is told). Waiting for Dani's Bring in button: the to-do to check the name The Wild Lantern, the project renamed Tessera: The Wild Lantern, and this session's pictures. Left for Dani: the tagline in Settings › General, and Search Console's sitemap (look again in a day or two; remove the old sitemap_index.xml).
